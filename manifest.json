@@ -1,0 +1,11 @@
+{
+	"id": "obsidian-rest-api-plugin",
+	"name": "RestAPI Plugin",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "Use RestAPI for your pipeline.",
+	"author": "Loop-lab",
+	"authorUrl": "https://loop-lab.github.com",
+	"fundingUrl": "",
+	"isDesktopOnly": true
+}

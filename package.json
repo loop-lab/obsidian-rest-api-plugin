@@ -1,0 +1,26 @@
+{
+	"name": "obsidian-rest-api-plugin",
+	"version": "1.0.0",
+	"description": "Use RestAPI for your pipeline.",
+	"main": "main.js",
+	"scripts": {
+		"dev": "node esbuild.config.mjs",
+		"build": "node esbuild.config.mjs production"
+	},
+	"keywords": ["obsidian", "plugin", "rest-api"],
+	"license": "MIT",
+	"devDependencies": {
+		"@types/node": "^16.11.6",
+		"@types/express": "^4.17.21",
+		"@types/cors": "^2.8.17",
+		"@types/body-parser": "^1.19.5",
+		"esbuild": "0.25.5",
+		"typescript": "^5.8.3",
+		"obsidian": "latest"
+	},
+	"dependencies": {
+		"express": "^4.18.2",
+		"cors": "^2.8.5",
+		"body-parser": "^1.20.2"
+	}
+}
